@@ -1,10 +1,9 @@
 FARB 2022 EMPLOYEE JOB REGISTER
 Classification: Established Workforce Assignments
-Total Assigned Employees: 250
+Total Assigned Employees: 500
 Total Workforce: 500
-Unassigned New Recruits: 250
+Unassigned New Recruits: 0
 Record Format: Employee ID | Full Name | Department | Job Title
-
 FARB-2022-001 | Alexander Bennett | Executive Administration | Founding Director
 FARB-2022-002 | Olivia Mitchell | Executive Administration | Deputy Director
 FARB-2022-003 | Daniel Kowalski | Anomaly Research | Principal Anomaly Researcher
@@ -255,3 +254,253 @@ FARB-2022-247 | Mei Wong | Executive Administration | Governance Secretariat Off
 FARB-2022-248 | Stefan Ionescu | Executive Administration | Organisational Planning Specialist
 FARB-2022-249 | Asha Kapoor | Executive Administration | Directorate Support Coordinator
 FARB-2022-250 | Daniel Mercer | Executive Administration | Executive Review Analyst
+FARB-2022-251 | Ethan Gallagher | Executive Administration | Founding Director
+FARB-2022-252 | Amelia Russo | Executive Administration | Deputy Director
+FARB-2022-253 | Nathaniel Ward | Anomaly Research | Principal Anomaly Researcher
+FARB-2022-254 | Soraya Farzan | Biological Research | Research Biologist
+FARB-2022-255 | Oliver McCarthy | Chemical Research | Chemical Research Scientist
+FARB-2022-256 | Hanae Fujimoto | Medical Services | Medical Officer
+FARB-2022-257 | Benjamin Laurent | Security | Security Director
+FARB-2022-258 | Amina Diallo | Archives and Records | Chief Records Archivist
+FARB-2022-259 | Samuel Whitmore | Field Operations | Field Operations Coordinator
+FARB-2022-260 | Lucia Ferraro | Psychology and Behaviour | Behavioural Researcher
+FARB-2022-261 | Kaito Mori | Engineering | Senior Systems Engineer
+FARB-2022-262 | Zara Siddiqui | Administration | Personnel Administrator
+FARB-2022-263 | Matthew O'Brien | Intelligence and Analysis | Intelligence Analyst
+FARB-2022-264 | Elise Schneider | Logistics and Supply | Supply Coordinator
+FARB-2022-265 | Jamal Thompson | Containment Management | Containment Supervisor
+FARB-2022-266 | Yvette Dubois | Technology and Computing | Systems Programmer
+FARB-2022-267 | Arjun Malhotra | Environmental Studies | Environmental Scientist
+FARB-2022-268 | Nina Petrescu | Physical Research | Applied Physics Researcher
+FARB-2022-269 | Caleb Montgomery | Legal Affairs | Legal Adviser
+FARB-2022-270 | Mariam El-Sayed | Communications | Communications Officer
+FARB-2022-271 | Lucas Bennett | Anomaly Research | Anomaly Documentation Specialist
+FARB-2022-272 | Ingrid Solberg | Biological Research | Laboratory Technician
+FARB-2022-273 | Rafael Castillo | Chemical Research | Chemical Laboratory Technician
+FARB-2022-274 | Hannah McLeod | Medical Services | Clinical Research Nurse
+FARB-2022-275 | Tariq Bashir | Security | Security Shift Supervisor
+FARB-2022-276 | Emilia Kowalska | Archives and Records | Records Management Officer
+FARB-2022-277 | George Nakamura | Field Operations | Field Survey Specialist
+FARB-2022-278 | Amara Mensah | Psychology and Behaviour | Psychological Assessment Officer
+FARB-2022-279 | Daniel Whitaker | Engineering | Mechanical Engineer
+FARB-2022-280 | Yasmine Haddad | Administration | Recruitment Officer
+FARB-2022-281 | Connor Fitzgerald | Intelligence and Analysis | Data Analysis Specialist
+FARB-2022-282 | Mei Tan | Logistics and Supply | Procurement Officer
+FARB-2022-283 | Victor Marin | Containment Management | Containment Systems Technician
+FARB-2022-284 | Chloe Bennett | Technology and Computing | Network Administrator
+FARB-2022-285 | Hassan Mahmoud | Environmental Studies | Environmental Monitoring Technician
+FARB-2022-286 | Sofia Lindholm | Physical Research | Materials Researcher
+FARB-2022-287 | Ethan Wallace | Legal Affairs | Compliance Officer
+FARB-2022-288 | Leila Osman | Communications | Internal Communications Specialist
+FARB-2022-289 | Adrian Castillo | Anomaly Research | Research Data Analyst
+FARB-2022-290 | Grace Nakamoto | Biological Research | Specimen Records Technician
+FARB-2022-291 | Peter Gallagher | Field Operations | Field Equipment Specialist
+FARB-2022-292 | Farah Qureshi | Medical Services | Medical Laboratory Technician
+FARB-2022-293 | Julian Mercer | Security | Access Control Officer
+FARB-2022-294 | Anika Das | Archives and Records | Document Preservation Specialist
+FARB-2022-295 | Michael Donnelly | Engineering | Electrical Engineer
+FARB-2022-296 | Yara Haddad | Technology and Computing | Database Administrator
+FARB-2022-297 | Kenji Takahashi | Administration | Finance Officer
+FARB-2022-298 | Bethany Moore | Psychology and Behaviour | Behavioural Records Analyst
+FARB-2022-299 | Ibrahim Khalifa | Containment Management | Containment Inspection Officer
+FARB-2022-300 | Clara Moretti | Logistics and Supply | Inventory Control Officer
+FARB-2022-301 | Thomas McAllister | Anomaly Research | Anomaly Field Researcher
+FARB-2022-302 | Aisha Bello | Anomaly Research | Anomaly Behaviour Analyst
+FARB-2022-303 | Felix Andersson | Anomaly Research | Anomalous Materials Specialist
+FARB-2022-304 | Camila Reyes | Anomaly Research | Anomaly Documentation Officer
+FARB-2022-305 | Rowan Mitchell | Anomaly Research | Anomaly Testing Coordinator
+FARB-2022-306 | Nadia Mansour | Anomaly Research | Anomaly Research Assistant
+FARB-2022-307 | Elliot Fraser | Anomaly Research | Anomaly Observation Specialist
+FARB-2022-308 | Sora Kim | Anomaly Research | Anomaly Data Curator
+FARB-2022-309 | Patrick Osei | Anomaly Research | Anomaly Theory Researcher
+FARB-2022-310 | Valentina Greco | Anomaly Research | Anomaly Survey Officer
+FARB-2022-311 | Daniel Ibrahim | Biological Research | Senior Research Biologist
+FARB-2022-312 | Isabelle Martin | Biological Research | Microbiology Technician
+FARB-2022-313 | Yusuf Abdullah | Biological Research | Genetics Research Assistant
+FARB-2022-314 | Emily Hartmann | Biological Research | Specimen Analysis Officer
+FARB-2022-315 | Marcus Ferreira | Biological Research | Ecological Researcher
+FARB-2022-316 | Layla Saeed | Biological Research | Cellular Studies Technician
+FARB-2022-317 | Oliver Bennett | Biological Research | Comparative Biology Analyst
+FARB-2022-318 | Rina Kobayashi | Biological Research | Biosample Coordinator
+FARB-2022-319 | Gabriel Mensah | Biological Research | Research Vivarium Officer
+FARB-2022-320 | Sophie McKenzie | Biological Research | Biological Data Specialist
+FARB-2022-321 | Anton Varga | Chemical Research | Chemical Analysis Specialist
+FARB-2022-322 | Amira Nordin | Chemical Research | Laboratory Process Officer
+FARB-2022-323 | Henry Sullivan | Chemical Research | Compound Researcher
+FARB-2022-324 | Tessa van Leeuwen | Chemical Research | Chemical Instrument Technician
+FARB-2022-325 | Arman Rahimi | Chemical Research | Reagent Quality Analyst
+FARB-2022-326 | Lucy Fitzgerald | Chemical Research | Reaction Studies Assistant
+FARB-2022-327 | Diego Moreira | Chemical Research | Materials Chemistry Researcher
+FARB-2022-328 | Nadia El-Khoury | Chemical Research | Laboratory Safety Coordinator
+FARB-2022-329 | Caleb Richardson | Chemical Research | Chemical Data Officer
+FARB-2022-330 | Mina Park | Chemical Research | Analytical Chemistry Technician
+FARB-2022-331 | James O'Donnell | Physical Research | Applied Physics Specialist
+FARB-2022-332 | Saira Hussain | Physical Research | Experimental Measurement Officer
+FARB-2022-333 | Vincent Romano | Physical Research | Energy Research Technician
+FARB-2022-334 | Freya Lindberg | Physical Research | Materials Physics Analyst
+FARB-2022-335 | Ahmed Nasser | Physical Research | Optical Systems Researcher
+FARB-2022-336 | Claire Beaumont | Physical Research | Acoustics Research Assistant
+FARB-2022-337 | Rohan Kapoor | Physical Research | Field Physics Technician
+FARB-2022-338 | Elena Markovic | Physical Research | Calibration Specialist
+FARB-2022-339 | Wesley Grant | Physical Research | Thermal Systems Analyst
+FARB-2022-340 | Yasmin Farouk | Physical Research | Physical Research Coordinator
+FARB-2022-341 | Haruto Nishimura | Medical Services | Clinical Services Officer
+FARB-2022-342 | Olivia Shaw | Medical Services | Occupational Health Specialist
+FARB-2022-343 | Malik Johnson | Medical Services | Medical Assessment Coordinator
+FARB-2022-344 | Teresa Costa | Medical Services | Emergency Care Technician
+FARB-2022-345 | Simon Adler | Medical Services | Clinical Laboratory Analyst
+FARB-2022-346 | Aaliyah Rahman | Medical Services | Medical Imaging Technician
+FARB-2022-347 | Nathan Doyle | Medical Services | Medical Research Assistant
+FARB-2022-348 | Mina Hassan | Medical Services | Staff Health Coordinator
+FARB-2022-349 | Marco De Luca | Medical Services | Medical Equipment Specialist
+FARB-2022-350 | Erin Wallace | Medical Services | Patient Records Officer
+FARB-2022-351 | Kieran Murphy | Security | Security Operations Officer
+FARB-2022-352 | Hana Watanabe | Security | Protective Services Supervisor
+FARB-2022-353 | Elias Romano | Security | Access Systems Specialist
+FARB-2022-354 | Brooke Jensen | Security | Security Assessment Analyst
+FARB-2022-355 | Farid Rahman | Security | Patrol Coordination Officer
+FARB-2022-356 | Anya Volkova | Security | Security Training Specialist
+FARB-2022-357 | Christopher Walsh | Security | Incident Response Officer
+FARB-2022-358 | Laila Benali | Security | Perimeter Monitoring Technician
+FARB-2022-359 | Nikhil Banerjee | Security | Personnel Protection Officer
+FARB-2022-360 | Celeste Martin | Security | Security Records Analyst
+FARB-2022-361 | Owen McAllister | Archives and Records | Senior Archivist
+FARB-2022-362 | Samira Haddad | Archives and Records | Digital Records Curator
+FARB-2022-363 | Tomas Eriksson | Archives and Records | Document Classification Officer
+FARB-2022-364 | Jasmine Okafor | Archives and Records | Historical Records Researcher
+FARB-2022-365 | Victor Chen | Archives and Records | Archive Preservation Technician
+FARB-2022-366 | Eliza Petrova | Archives and Records | Evidence Records Coordinator
+FARB-2022-367 | Abdul Rahim | Archives and Records | File Integrity Analyst
+FARB-2022-368 | Natalie Brooks | Archives and Records | Records Access Officer
+FARB-2022-369 | Rafael Duarte | Archives and Records | Archive Indexing Specialist
+FARB-2022-370 | Keira Sullivan | Archives and Records | Records Audit Officer
+FARB-2022-371 | Jun-ho Lee | Field Operations | Field Expedition Leader
+FARB-2022-372 | Miriam Alvarez | Field Operations | Survey Operations Officer
+FARB-2022-373 | Stephen Cole | Field Operations | Field Sampling Specialist
+FARB-2022-374 | Dalia Mansour | Field Operations | Remote Site Coordinator
+FARB-2022-375 | Louis Fontaine | Field Operations | Expedition Logistics Officer
+FARB-2022-376 | Kiara Desai | Field Operations | Field Observation Technician
+FARB-2022-377 | Mikhail Sokolov | Field Operations | Terrain Assessment Analyst
+FARB-2022-378 | Fiona Byrne | Field Operations | Field Support Coordinator
+FARB-2022-379 | Hamza Qadir | Field Operations | Survey Equipment Officer
+FARB-2022-380 | Gabriella Cruz | Field Operations | Field Research Assistant
+FARB-2022-381 | Peter Lindström | Psychology and Behaviour | Behavioural Assessment Specialist
+FARB-2022-382 | Amina Saleh | Psychology and Behaviour | Cognitive Researcher
+FARB-2022-383 | Elliot McBride | Psychology and Behaviour | Interview Services Officer
+FARB-2022-384 | Yuna Sakamoto | Psychology and Behaviour | Human Factors Analyst
+FARB-2022-385 | Darius Bennett | Psychology and Behaviour | Psychological Records Coordinator
+FARB-2022-386 | Teresa Novak | Psychology and Behaviour | Behavioural Observation Technician
+FARB-2022-387 | Callum Hughes | Psychology and Behaviour | Decision Studies Researcher
+FARB-2022-388 | Salma Farouk | Psychology and Behaviour | Research Ethics Liaison
+FARB-2022-389 | Matteo Bellini | Psychology and Behaviour | Interview Analysis Officer
+FARB-2022-390 | Naomi Fischer | Psychology and Behaviour | Wellbeing Assessment Specialist
+FARB-2022-391 | George Mensah | Engineering | Structural Systems Engineer
+FARB-2022-392 | Alina Dumitrescu | Engineering | Mechanical Design Specialist
+FARB-2022-393 | Wesley Carter | Engineering | Electrical Systems Technician
+FARB-2022-394 | Saira Khan | Engineering | Facilities Engineering Officer
+FARB-2022-395 | Diego Navarro | Engineering | Instrumentation Engineer
+FARB-2022-396 | Elise Morgan | Engineering | Power Systems Analyst
+FARB-2022-397 | Tariq Aziz | Engineering | Maintenance Planning Officer
+FARB-2022-398 | Clara Whitmore | Engineering | Mechanical Workshop Supervisor
+FARB-2022-399 | Kenji Nakamura | Engineering | Building Services Technician
+FARB-2022-400 | Paige Donovan | Engineering | Engineering Quality Inspector
+FARB-2022-401 | Ahmed Faris | Technology and Computing | Software Systems Engineer
+FARB-2022-402 | Helena Berg | Technology and Computing | Network Security Analyst
+FARB-2022-403 | Malcolm Hayes | Technology and Computing | Database Operations Specialist
+FARB-2022-404 | Rina Suzuki | Technology and Computing | Systems Integration Officer
+FARB-2022-405 | Arjun Chatterjee | Technology and Computing | Digital Infrastructure Technician
+FARB-2022-406 | Eva Moreau | Technology and Computing | Application Support Analyst
+FARB-2022-407 | Nathaniel Foster | Technology and Computing | Computing Research Assistant
+FARB-2022-408 | Noor Mahmoud | Technology and Computing | Data Systems Administrator
+FARB-2022-409 | Marco Silva | Technology and Computing | Cybersecurity Coordinator
+FARB-2022-410 | Harriet Dawson | Technology and Computing | Technical Support Engineer
+FARB-2022-411 | Bilal Qureshi | Intelligence and Analysis | Intelligence Research Officer
+FARB-2022-412 | Sienna Clarke | Intelligence and Analysis | Incident Pattern Analyst
+FARB-2022-413 | Emil Novak | Intelligence and Analysis | Information Verification Specialist
+FARB-2022-414 | Asha Mensah | Intelligence and Analysis | Strategic Assessment Officer
+FARB-2022-415 | Kaito Yamamoto | Intelligence and Analysis | Threat Intelligence Researcher
+FARB-2022-416 | Madeline Cooper | Intelligence and Analysis | Open Information Analyst
+FARB-2022-417 | Yusuf Osman | Intelligence and Analysis | Intelligence Records Coordinator
+FARB-2022-418 | Daniela Moretti | Intelligence and Analysis | Operational Analysis Officer
+FARB-2022-419 | Rowan Ellis | Intelligence and Analysis | Research Intelligence Assistant
+FARB-2022-420 | Amira Saleh | Intelligence and Analysis | Information Fusion Specialist
+FARB-2022-421 | Patrick Fraser | Logistics and Supply | Supply Chain Analyst
+FARB-2022-422 | Mei Nakamura | Logistics and Supply | Inventory Planning Officer
+FARB-2022-423 | Stefan Keller | Logistics and Supply | Procurement Specialist
+FARB-2022-424 | Zoya Hassan | Logistics and Supply | Warehouse Systems Coordinator
+FARB-2022-425 | Andrew Romano | Logistics and Supply | Transport Logistics Officer
+FARB-2022-426 | Leona Walsh | Logistics and Supply | Equipment Distribution Supervisor
+FARB-2022-427 | Farhan Siddiqui | Logistics and Supply | Materials Tracking Analyst
+FARB-2022-428 | Brooke Tanaka | Logistics and Supply | Supply Records Technician
+FARB-2022-429 | Dominic Fletcher | Logistics and Supply | Resource Allocation Officer
+FARB-2022-430 | Celina Costa | Logistics and Supply | Receiving Operations Coordinator
+FARB-2022-431 | Ibrahim Nordin | Containment Management | Containment Operations Officer
+FARB-2022-432 | Georgia Mercer | Containment Management | Containment Systems Analyst
+FARB-2022-433 | Tomasz Nowak | Containment Management | Facility Monitoring Specialist
+FARB-2022-434 | Aaliyah Mensah | Containment Management | Containment Planning Coordinator
+FARB-2022-435 | Felix Moreau | Containment Management | Inspection and Compliance Officer
+FARB-2022-436 | Yasmine Karim | Containment Management | Containment Maintenance Technician
+FARB-2022-437 | Lucas McBride | Containment Management | Environmental Control Analyst
+FARB-2022-438 | Hana Ito | Containment Management | Containment Records Specialist
+FARB-2022-439 | Jamal Brooks | Containment Management | Site Readiness Officer
+FARB-2022-440 | Anya Petrov | Containment Management | Containment Support Engineer
+FARB-2022-441 | Peter Whitaker | Administration | Administrative Services Officer
+FARB-2022-442 | Mariam Saleh | Administration | Finance Administration Analyst
+FARB-2022-443 | Stephen O'Neill | Administration | Scheduling Coordinator
+FARB-2022-444 | Valeria Mendes | Administration | Contract Services Officer
+FARB-2022-445 | Haruto Kato | Administration | Office Operations Supervisor
+FARB-2022-446 | Erin Clarke | Administration | Budget Planning Assistant
+FARB-2022-447 | Rohan Deshmukh | Administration | Administrative Records Specialist
+FARB-2022-448 | Lucia Ferrer | Administration | Policy Support Officer
+FARB-2022-449 | Darius Williams | Administration | Executive Services Coordinator
+FARB-2022-450 | Clara Lindgren | Administration | Business Process Analyst
+FARB-2022-451 | Ahmed Rahimi | Communications | Internal Communications Officer
+FARB-2022-452 | Natalie Chen | Communications | Technical Communications Specialist
+FARB-2022-453 | Victor Alvarez | Communications | Information Bulletin Editor
+FARB-2022-454 | Sora Tanaka | Communications | Communications Systems Technician
+FARB-2022-455 | Kieran O'Sullivan | Communications | Public Liaison Coordinator
+FARB-2022-456 | Amara Diallo | Communications | Operational Briefing Officer
+FARB-2022-457 | Elliot James | Communications | Media Records Analyst
+FARB-2022-458 | Farah Malik | Communications | Staff Information Coordinator
+FARB-2022-459 | Marco Bianchi | Communications | Publication Quality Officer
+FARB-2022-460 | Yvette Laurent | Communications | Communications Research Assistant
+FARB-2022-461 | Caleb Hughes | Legal Affairs | Regulatory Compliance Specialist
+FARB-2022-462 | Salma Ibrahim | Legal Affairs | Research Governance Officer
+FARB-2022-463 | Nils Pettersson | Legal Affairs | Contract Review Analyst
+FARB-2022-464 | Daniela Rossi | Legal Affairs | Legal Records Coordinator
+FARB-2022-465 | Hamza Ali | Legal Affairs | Policy Compliance Adviser
+FARB-2022-466 | Keira Bennett | Legal Affairs | Privacy Review Officer
+FARB-2022-467 | Jun Watanabe | Legal Affairs | Internal Investigations Liaison
+FARB-2022-468 | Miriam Duarte | Legal Affairs | Ethics Documentation Specialist
+FARB-2022-469 | Owen Carter | Legal Affairs | Legal Research Assistant
+FARB-2022-470 | Yasmin Nasser | Legal Affairs | Standards and Governance Officer
+FARB-2022-471 | Tomas Becker | Environmental Studies | Environmental Assessment Officer
+FARB-2022-472 | Naomi Okoye | Environmental Studies | Ecological Monitoring Specialist
+FARB-2022-473 | Adrian Walsh | Environmental Studies | Site Conditions Analyst
+FARB-2022-474 | Amina Rahman | Environmental Studies | Contamination Survey Technician
+FARB-2022-475 | George Petrov | Environmental Studies | Environmental Data Coordinator
+FARB-2022-476 | Elise Nakamoto | Environmental Studies | Habitat Research Assistant
+FARB-2022-477 | Bilal Mansour | Environmental Studies | Water Systems Analyst
+FARB-2022-478 | Fiona Laurent | Environmental Studies | Atmospheric Monitoring Officer
+FARB-2022-479 | Diego Fischer | Environmental Studies | Environmental Compliance Specialist
+FARB-2022-480 | Talia McKenzie | Environmental Studies | Field Ecology Technician
+FARB-2022-481 | Arman Haddad | Personnel and Recruitment | Recruitment Assessment Officer
+FARB-2022-482 | Harriet Suzuki | Personnel and Recruitment | Workforce Planning Analyst
+FARB-2022-483 | Wesley Alvarez | Personnel and Recruitment | Staff Induction Coordinator
+FARB-2022-484 | Laila Mensah | Personnel and Recruitment | Personnel Records Specialist
+FARB-2022-485 | Nathaniel Romano | Personnel and Recruitment | Training Administration Officer
+FARB-2022-486 | Celeste Qureshi | Personnel and Recruitment | Employee Relations Adviser
+FARB-2022-487 | Kaito Ferreira | Personnel and Recruitment | Staffing Operations Analyst
+FARB-2022-488 | Brooke Petrescu | Personnel and Recruitment | Professional Development Coordinator
+FARB-2022-489 | Farid Johansson | Personnel and Recruitment | Workforce Data Officer
+FARB-2022-490 | Sienna Osei | Personnel and Recruitment | Personnel Compliance Specialist
+FARB-2022-491 | Malcolm Tan | Executive Administration | Executive Planning Officer
+FARB-2022-492 | Rina Campbell | Executive Administration | Directorate Research Adviser
+FARB-2022-493 | Yusuf Clarke | Executive Administration | Senior Policy Coordinator
+FARB-2022-494 | Anya Williams | Executive Administration | Department Liaison Officer
+FARB-2022-495 | Patrick Moreira | Executive Administration | Strategic Operations Analyst
+FARB-2022-496 | Zoya Andersson | Executive Administration | Executive Records Manager
+FARB-2022-497 | Christopher Rahman | Executive Administration | Governance Secretariat Officer
+FARB-2022-498 | Mina Gallagher | Executive Administration | Organisational Planning Specialist
+FARB-2022-499 | Stephen Nakamura | Executive Administration | Directorate Support Coordinator
+FARB-2022-500 | Asha Whitaker | Executive Administration | Executive Review Analyst
